@@ -1,1 +1,1 @@
-Welcome to the **Coursera-test page**!
+Welcome to my **Coursera-test home page**!
